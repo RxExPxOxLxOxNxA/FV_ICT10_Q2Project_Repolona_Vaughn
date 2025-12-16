@@ -1,0 +1,228 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Merriweather:wght@300;400;700&display=swap');
+
+:root {
+    --bg: #f6fbf7;
+    --panel: #ffffff;
+    --accent: #0a6f45;
+    --dark: #063a28;
+    --muted: #7b9b8a;
+}
+
+html,
+body {
+    height: 100%;
+}
+
+body {
+    margin: 0;
+    font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Arial;
+    background: linear-gradient(180deg, #f3fbf6 0%, var(--bg) 100%);
+    color: #0f241c;
+    -webkit-font-smoothing: antialiased;
+}
+
+/* ================= NAVBAR ================= */
+
+nav {
+    background: var(--dark);
+    padding: 14px 20px;
+    box-shadow: 0 2px 8px rgba(3, 20, 12, 0.15);
+}
+
+nav a {
+    color: white;
+    margin-right: 18px;
+    font-size: 1.08rem;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+nav a:hover {
+    opacity: 0.95;
+}
+
+/* ================= HEADINGS ================= */
+
+h1 {
+    margin: 0 0 8px 0;
+    font-family: 'Merriweather', serif;
+    color: var(--dark);
+    padding: 12px 18px;
+    text-align: center;
+}
+
+/* ================= CONTENT BOX ================= */
+
+.box {
+    max-width: 1000px;
+    margin: 30px auto;
+    background: var(--panel);
+    padding: 22px;
+    border-radius: 12px;
+    border: 1px solid rgba(6, 58, 40, 0.06);
+    box-shadow: 0 6px 24px rgba(6, 58, 40, 0.06);
+}
+
+/* ================= TEXT ================= */
+
+.lead {
+    color: var(--muted);
+    font-size: 1rem;
+    margin-top: 6px;
+    text-align: center;
+}
+
+.small-muted {
+    color: var(--muted);
+    font-size: 0.95rem;
+}
+
+/* ================= BUTTONS ================= */
+
+button {
+    background: var(--accent);
+    color: white;
+    border: none;
+    padding: 12px 18px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-weight: 700;
+    display: block;
+    margin: 18px auto;
+    font-size: 1rem;
+}
+
+button:hover {
+    background: #0a8a52;
+}
+
+/* ================= FORM ================= */
+
+label {
+    display: block;
+    margin-top: 10px;
+    color: var(--dark);
+    font-weight: 600;
+}
+
+input,
+select {
+    width: 100%;
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid rgba(6, 58, 40, 0.08);
+    background: #fff;
+}
+
+/* two-column form grid for subject inputs */
+.form-grid{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:18px 28px;
+    margin-top:8px;
+}
+.form-grid .field{display:flex;flex-direction:column}
+
+@media (max-width:720px){
+    .form-grid{grid-template-columns:1fr}
+}
+
+/* ================= HERO SECTION ================= */
+
+.hero {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 18px;
+}
+
+.hero-img {
+    width: 180px;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 12px;
+    border: 3px solid rgba(10, 111, 69, 0.12);
+}
+
+.hero-content {
+    flex: 1;
+}
+
+.cta {
+    display: inline-block;
+    background: var(--accent);
+    color: white;
+    padding: 10px 16px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 600;
+    margin-top: 12px;
+}
+
+.cta:hover {
+    background: #0a8a52;
+}
+
+/* ================= CLUB OUTPUT ================= */
+
+#club_output {
+    margin-top: 18px;
+    padding: 14px;
+    border-radius: 10px;
+    background: #f7fdf8;
+    border: 1px solid rgba(10, 111, 69, 0.08);
+    color: var(--dark);
+}
+
+.club-title {
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+.club-desc {
+    color: var(--muted);
+    line-height: 1.45;
+}
+
+/* individual club fields */
+.club-field{margin:10px 0;padding:8px 0;border-bottom:1px dashed rgba(6,58,40,0.04)}
+.club-field strong{display:block;color:var(--dark);font-weight:800;margin-bottom:6px}
+.club-value{display:block;color:var(--dark);font-size:1rem}
+
+/* ================= FOOTER ================= */
+
+.footer {
+    margin-top: 18px;
+    text-align: center;
+    color: var(--muted);
+    font-size: 0.9rem;
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media (max-width: 800px) {
+    .hero {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hero-img {
+        width: 220px;
+        height: 140px;
+    }
+}
+
+/* flank images sit outside the .box and align vertically with it */
+.hero-area{position:relative;max-width:1200px;margin:30px auto;display:block;padding:0 100px}
+.flank{width:260px;height:260px;object-fit:cover;border-radius:14px;border:4px solid rgba(10,111,69,0.12);position:absolute;top:50%;transform:translateY(-50%);box-shadow:0 10px 30px rgba(6,58,40,0.12)}
+.flank.left{left:0;transform:translate(-150%, -50%)}
+.flank.right{right:0;transform:translate(150%, -50%)}
+
+@media (max-width:1200px){
+    .hero-area{padding:0 60px}
+}
+
+@media (max-width:1000px){
+    .flank{display:none}
+    .hero-area{padding:0 18px}
+}

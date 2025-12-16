@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>School Clubs</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://pyscript.net/releases/2025.7.3/core.css">
+    <script type="module" src="https://pyscript.net/releases/2025.7.3/core.js"></script>
+</head>
+<body>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="gwa_calculator.html">GWA Calculator</a>
+    <a href="club_info.html">School Clubs</a>
+    <span style="float:right;color:#cfeee0;font-weight:600">OBMC</span>
+</nav>
+
+<div class="box">
+    <h1>School Club Information</h1>
+    <p class="lead">Explore clubs that build skills, teamwork, and leadership.</p>
+
+    <label for="club_select">Select a Club</label>
+    <select id="club_select">
+        <option value="">-- Choose a Club --</option>
+        <option value="Marching Band">Marching Band</option>
+        <option value="Glee Club">Glee Club</option>
+        <option value="Dance Club">Dance Club</option>
+        <option value="Math Club">Math Club</option>
+        <option value="Science Club">Science Club</option>
+    </select>
+
+    <button py-click="show_club">Show Club Information</button>
+
+    <div id="club_output">
+        <!-- club details will be rendered here by pyscript -->
+    </div>
+</div>
+
+<py-script src="main.py"></py-script>
+
+</body>
+</html>

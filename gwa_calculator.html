@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>GWA Calculator</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://pyscript.net/releases/2025.7.3/core.css">
+    <script type="module" src="https://pyscript.net/releases/2025.7.3/core.js"></script>
+</head>
+<body>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="gwa_calculator.html">GWA Calculator</a>
+    <a href="club_info.html">School Clubs</a>
+    <span style="float:right;color:#cfeee0;font-weight:600">OBMC</span>
+</nav>
+
+<h1>Student Grade Calculator</h1>
+
+<div class="box">
+
+    <div class="box">
+
+    <label>First Name:</label>
+    <input type="text" id="first_name">
+
+    <label>Last Name:</label>
+    <input type="text" id="last_name">
+
+    <div class="form-grid">
+        <div class="field">
+            <label for="science">Science</label>
+            <input type="number" id="science" min="70" max="100" step="0.1" placeholder="70 - 100">
+        </div>
+        <div class="field">
+            <label for="math">Math</label>
+            <input type="number" id="math" min="70" max="100" step="0.1" placeholder="70 - 100">
+        </div>
+        <div class="field">
+            <label for="english">English</label>
+            <input type="number" id="english" min="70" max="100" step="0.1" placeholder="70 - 100">
+        </div>
+        <div class="field">
+            <label for="filipino">Filipino</label>
+            <input type="number" id="filipino" min="70" max="100" step="0.1" placeholder="70 - 100">
+        </div>
+        <div class="field">
+            <label for="ict">ICT</label>
+            <input type="number" id="ict" min="70" max="100" step="0.1" placeholder="70 - 100">
+        </div>
+        <div class="field">
+            <label for="pe">PE</label>
+            <input type="number" id="pe" min="70" max="100" step="0.1" placeholder="70 - 100">
+        </div>
+    </div>
+
+    <button py-click="general_weighted_average">Calculate GWA</button>
+
+    <div id="student_info"></div>
+    <div id="summary"></div>
+    <div id="output"></div>
+
+</div>
+
+<py-script src="main.py"></py-script>
+
+</body>
+</html>
